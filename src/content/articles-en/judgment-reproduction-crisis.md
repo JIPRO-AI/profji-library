@@ -143,7 +143,7 @@ AX produces short-term efficiency. At the same time, it can erode the path throu
 
 ## References
 
-[1] Bloomberg (2025). "Klarna CEO Reverses Course on AI: Hiring Humans Again After Service Quality Drop." — Sebastian Siemiatkowski's "lower quality" admission.
+[1] Bloomberg (2025). "Klarna Slows AI-Driven Job Cuts With Call for Real People." — Sebastian Siemiatkowski's "lower quality" admission.
 
 [2] Brynjolfsson, E., Rock, D., & Syverson, C. (2021). "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies." *American Economic Journal: Macroeconomics*, 13(1), 333–372. — Lag in measuring the productivity of new technologies.
 

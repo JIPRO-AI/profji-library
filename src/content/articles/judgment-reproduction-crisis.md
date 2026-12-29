@@ -168,7 +168,7 @@ AX는 효율을 만든다. 하지만 동시에 인간 판단력이 만들어지�
 
 ## 참고문헌
 
-[1] Bloomberg (2025). "Klarna CEO Reverses Course on AI: Hiring Humans Again After Service Quality Drop." — Sebastian Siemiatkowski의 'lower quality' 인정 인터뷰.
+[1] Bloomberg (2025). "Klarna Slows AI-Driven Job Cuts With Call for Real People." — Sebastian Siemiatkowski의 'lower quality' 인정 인터뷰.
 
 [2] Brynjolfsson, E., Rock, D., & Syverson, C. (2021). "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies." *American Economic Journal: Macroeconomics*, 13(1), 333–372. — 신기술 도입의 생산성 측정 지연.
 
